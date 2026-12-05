@@ -19,7 +19,7 @@ Before reading the whole thing, please submit a prompt to an AI agent such as Cl
 
 ```
 Please read the following README and summarise its contents.
-https://raw.githubusercontent.com/akvtr/hr-monitor/refs/heads/main/README.md
+https://raw.githubusercontent.com/akvtr/VRCX-0-alp/refs/heads/master/README.md
 ```
 
 ## What's different
