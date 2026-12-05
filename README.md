@@ -13,6 +13,15 @@ This README only covers what is different in VRCX-0-alp. For everything else
 > Please do not report VRCX-0-alp problems to the upstream Discord or issue
 > tracker.
 
+## Ask an AI Instead
+
+Before reading the whole thing, please submit a prompt to an AI agent such as Claude Code, Codex or Antigravity.
+
+```
+Please read the following README and summarise its contents.
+https://raw.githubusercontent.com/akvtr/hr-monitor/refs/heads/main/README.md
+```
+
 ## What's different
 
 ### Runs as its own app
